@@ -19,4 +19,5 @@ Team Gambit
 | Wiki Structure and Tool Use | 1 | Avnil Sharma | @setab-as | Wiki home page and navigation; README; .gitignore; checking every member has commits and assigned issues |
 
 ## Links
+- Project Board - _link to be added_
 - [Repository](https://github.com/cmput301-gambit/gambit-events)
