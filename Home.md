@@ -10,7 +10,7 @@ Team Gambit
 - [[CRC Cards]]
 - [[Tool Use]]
 
-## Team Roles (Part 2)
+## Part 2 Team Roles
 | Area | People | Name(s) | GitHub | Owns |
 |---|---|---|---|---|
 | Product Backlog | 2 | Karl Markowski, Yousif Al-Anbaki | @MayorHotdog, @yousif0606 | All issues created and filled in; Project board; wiki summary page |
