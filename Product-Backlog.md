@@ -2,3 +2,35 @@
    Owners: Karl Markowski, Yousif Al-Anbaki
 
    _In progress._
+| US # | Points | Risk | Halfway |
+|------|--------|------|---------|
+| 02.01.01 | 3 | Medium | TBD |
+| 02.01.02 | 5 | High | TBD |
+| 02.01.03 | 2 | Low | TBD |
+| 02.01.04 | 1 | Low | TBD |
+| 02.02.01 | 3 | Medium | TBD |
+| 02.03.01 | 2 | Low | TBD |
+| 02.04.01 | 5 | High | TBD |
+| 02.04.02 | 3 | Medium | TBD |
+| 02.04.03 | 2 | Medium | TBD |
+| 02.04.04 | 2 | Medium | TBD |
+| 02.04.05 | 1 | Low | TBD |
+| 02.04.06 | 2 | Medium | TBD |
+| 02.04.07 | 2 | Low | TBD |
+| 02.05.01 | 5 | High | TBD |
+| 02.06.01 | 2 | Low | TBD |
+| 02.07.01 | 2 | Low | TBD |
+| 02.07.02 | 1 | Low | TBD |
+| 02.07.03 | 1 | Low | TBD |
+| 02.08.01 | 3 | Medium | TBD |
+| 02.09.01 | 2 | Low | TBD |
+| 02.10.01 | 3 | Medium | TBD |
+| 02.10.02 | 2 | Low | TBD |
+| 02.11.01 | 2 | Low | TBD |
+| 02.12.01 | 3 | Medium | TBD |
+| 03.05.01 | 2 | Low | TBD |
+| 03.06.01 | 2 | Low | TBD |
+| 03.07.01 | 3 | Medium | TBD |
+| 03.08.01 | 2 | Low | TBD |
+| 03.11.01 | 3 | Medium | TBD |
+| 03.12.01 | 2 | Low | TBD |
