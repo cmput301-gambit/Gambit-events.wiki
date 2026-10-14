@@ -53,7 +53,6 @@ _In progress._
 <img width="393" height="852" alt="US 02 01 01-8" src="https://github.com/user-attachments/assets/026e607b-ed3a-4c85-bd88-6530d9378593" />
 <img width="393" height="852" alt="US 02 01 01-9" src="https://github.com/user-attachments/assets/05077a2e-5541-48f3-8a58-c319714079b7" />
 <img width="393" height="852" alt="US 02 01 01-10" src="https://github.com/user-attachments/assets/f4e884c4-1369-460a-a889-0571bc1b33ca" />
-<img width="393" height="852" alt="US 02 01 01-11" src="https://github.com/user-attachments/assets/8bc90fa5-5dc8-4b13-9dcb-ff99683c6331" />
 <img width="393" height="852" alt="US 02 01 01-12" src="https://github.com/user-attachments/assets/486a05e0-c8b2-42cb-ae8b-2f95d4a9a541" />
 <img width="393" height="852" alt="US 02 01 01-13" src="https://github.com/user-attachments/assets/e63fe9d2-b00d-4960-aff6-adec15743536" />
 <img width="393" height="852" alt="US 02 01 01-14" src="https://github.com/user-attachments/assets/3de3de05-3bdd-4aca-aab5-012911283705" />
