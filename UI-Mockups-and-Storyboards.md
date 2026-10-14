@@ -43,23 +43,41 @@ _In progress._
 
 
 # Campsite Owner
-<img width="393" height="852" alt="US 02 01 01-1" src="https://github.com/user-attachments/assets/2e5fdd0f-e29b-4394-ba15-21022842c132" />
-<img width="393" height="852" alt="US 02 01 01-2" src="https://github.com/user-attachments/assets/9a0d8bf3-972f-4b0b-9c66-e1ce6f21881a" />
-<img width="393" height="852" alt="US 02 01 01-3" src="https://github.com/user-attachments/assets/b2ede2a2-dd64-4f0d-b388-75f1ccc9c507" />
-<img width="393" height="852" alt="US 02 01 01-4" src="https://github.com/user-attachments/assets/7dde00f3-8c5b-4dbe-8f49-0cfd42103ea0" />
-<img width="393" height="852" alt="US 02 01 01-5" src="https://github.com/user-attachments/assets/cfd141ac-d6af-4bca-94f3-7f8da0b2edcb" />
-<img width="393" height="852" alt="US 02 01 01-6" src="https://github.com/user-attachments/assets/b5aeba7f-5074-447d-a1b2-7c2dc7e14e6a" />
-<img width="393" height="852" alt="US 02 01 01-7" src="https://github.com/user-attachments/assets/7d89ce53-6b03-415c-8edd-1bf12fe7a65e" />
-<img width="393" height="852" alt="US 02 01 01-8" src="https://github.com/user-attachments/assets/026e607b-ed3a-4c85-bd88-6530d9378593" />
-<img width="393" height="852" alt="US 02 01 01-9" src="https://github.com/user-attachments/assets/05077a2e-5541-48f3-8a58-c319714079b7" />
-<img width="393" height="852" alt="US 02 01 01-10" src="https://github.com/user-attachments/assets/f4e884c4-1369-460a-a889-0571bc1b33ca" />
-<img width="393" height="852" alt="US 02 01 01-12" src="https://github.com/user-attachments/assets/486a05e0-c8b2-42cb-ae8b-2f95d4a9a541" />
-<img width="393" height="852" alt="US 02 01 01-13" src="https://github.com/user-attachments/assets/e63fe9d2-b00d-4960-aff6-adec15743536" />
-<img width="393" height="852" alt="US 02 01 01-14" src="https://github.com/user-attachments/assets/3de3de05-3bdd-4aca-aab5-012911283705" />
-<img width="393" height="852" alt="US 02 01 01-15" src="https://github.com/user-attachments/assets/0a362159-55ea-4c9e-8fa3-99f1b54c09bc" />
-<img width="393" height="852" alt="US 02 01 01-16" src="https://github.com/user-attachments/assets/f54ef168-9845-4f92-95e9-6e7ac7cfc4c4" />
-<img width="393" height="852" alt="US 02 01 01" src="https://github.com/user-attachments/assets/913f096c-2800-43ca-93db-4dedac406ddd" />
-<img width="393" height="852" alt="US 02 01 04" src="https://github.com/user-attachments/assets/25941cab-eef4-40b6-b546-625da39b41fc" />
+
+## Registering Campsite
+
+## Setting Registration/Capacity & Booking Period
+
+## Camplist
+
+## Edit Camplist 
+
+## Edit Lottery/Booking 
+
+## All Reservations
+
+## Profile & Policy
+
+## Chat 
+
+
+<img width="393" height="852" alt="US 02 01 01-1" src="https://github.com/user-attachments/assets/78b65dc9-623e-4981-859a-436e643941fd" />
+<img width="393" height="852" alt="US 02 01 01-2" src="https://github.com/user-attachments/assets/5ccdd42c-7560-4d01-aade-da882ea253f9" />
+<img width="393" height="852" alt="US 02 01 01-3" src="https://github.com/user-attachments/assets/68568100-26f1-409b-a014-e5a8bd7ef765" />
+<img width="393" height="852" alt="US 02 01 01-4" src="https://github.com/user-attachments/assets/66042f47-e15c-41f7-a80d-85095c7f5448" />
+<img width="393" height="852" alt="US 02 01 01-5" src="https://github.com/user-attachments/assets/225b1943-bd13-434a-bf0f-91341552785b" />
+<img width="393" height="852" alt="US 02 01 01-6" src="https://github.com/user-attachments/assets/c08b4dce-4b02-47ee-8c02-d8ae6d337b22" />
+<img width="393" height="852" alt="US 02 01 01-7" src="https://github.com/user-attachments/assets/02b082fa-3e3d-4a04-af2c-8f92d538c895" />
+<img width="393" height="852" alt="US 02 01 01-8" src="https://github.com/user-attachments/assets/ae52d7a7-7e2b-4323-a972-a8aa07af8f2a" />
+<img width="393" height="852" alt="US 02 01 01-9" src="https://github.com/user-attachments/assets/11f6b3fd-c396-4245-aa8c-9ab4074ad8c1" />
+<img width="393" height="852" alt="US 02 01 01-10" src="https://github.com/user-attachments/assets/90cdc921-7245-4c1c-be5c-1df618049028" />
+<img width="393" height="852" alt="US 02 01 01-13" src="https://github.com/user-attachments/assets/a28d9ced-a670-447d-a222-6420bf7efd00" />
+<img width="393" height="852" alt="US 02 01 01-14" src="https://github.com/user-attachments/assets/abdc9ee9-cc70-448f-9e13-313f8fe18f6b" />
+<img width="393" height="852" alt="US 02 01 01-15" src="https://github.com/user-attachments/assets/2fba3cf6-a2ff-4105-be06-3fe737a470dd" />
+<img width="393" height="852" alt="US 02 01 01-16" src="https://github.com/user-attachments/assets/1f9e582b-8919-401a-a058-bb8d9d30d022" />
+<img width="393" height="852" alt="US 02 01 01" src="https://github.com/user-attachments/assets/c30619b1-46bf-40d5-a8c8-a7f0698da6c3" />
+<img width="393" height="852" alt="US 02 01 04" src="https://github.com/user-attachments/assets/ef126639-6e1a-428b-b75b-02469fbc1ff0" />
+
 
 
 
