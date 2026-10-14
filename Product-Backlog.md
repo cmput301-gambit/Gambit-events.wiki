@@ -2,6 +2,8 @@
    Owners: Karl Markowski, Yousif Al-Anbaki
 
    _In progress._
+
+# Entrants #
 | US # | Points | Risk | Halfway |
 |------|--------|------|---------|
 | 01.01.01 | 1 | Low | TBD |
@@ -30,6 +32,10 @@
 | 01.11.01 | 2 | Low | TBD |
 | 01.12.01 | 3 | Medium | TBD |
 | 01.13.01 | 2 | Medium | TBD |
+
+# Campsite Owners #
+| US # | Points | Risk | Halfway |
+|------|--------|------|---------|
 | 02.01.01 | 3 | Medium | TBD |
 | 02.01.02 | 5 | High | TBD |
 | 02.01.03 | 2 | Low | TBD |
@@ -54,6 +60,10 @@
 | 02.10.02 | 2 | Low | TBD |
 | 02.11.01 | 2 | Low | TBD |
 | 02.12.01 | 3 | Medium | TBD |
+
+# Admins #
+| US # | Points | Risk | Halfway |
+|------|--------|------|---------|
 | 03.01.01 | 2 | Low | TBD |
 | 03.02.01 | 3 | Medium | TBD |
 | 03.03.01 | 1 | Medium | TBD |
