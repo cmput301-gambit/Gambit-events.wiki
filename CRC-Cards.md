@@ -3,6 +3,8 @@ Owner: Muhanad Sawalha
 
 Each card lists a class, its responsibilities, and its collaborators. Screens, ViewModels, and FireStore helpers will be added in part 3. Repositories for part 3 are already included but may be ignored for part 2. 
 
+**Cards are still awaiting review. User story codes will be added to responsibilities and a relationship diagram will be added as well.**
+
 **Legend:** Bold names are classes. `<<interface>>` marks an interface card. "Implements" names the interface a class implements.
 
 ## Users and Roles
