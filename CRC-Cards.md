@@ -1,7 +1,7 @@
 # CRC Cards
 Owner: Muhanad Sawalha
 
-Each card lists a class, its responsibilities, and its collaborators.
+Each card lists a class, its responsibilities, and its collaborators. Screens, ViewModels, and FireStore helpers will be added in part 3. Repositories for part 3 are already included but may be ignored for part 2. 
 
 **Legend:** Bold names are classes. `<<interface>>` marks an interface card. "Implements" names the interface a class implements.
 
