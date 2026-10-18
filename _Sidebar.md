@@ -2,6 +2,7 @@
 
 **Part 2**
 - [[Product Backlog]]
-- [[UI Mockups and Storyboards]]
+- [[UI Mockups]]
+- [[Storyboards]]
 - [[CRC Cards]]
 - [[Tool Use]]
