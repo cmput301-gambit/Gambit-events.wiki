@@ -9,7 +9,8 @@ _In progress._
 <img width="393" height="852" alt="Signup" src="https://github.com/user-attachments/assets/a964b45e-cd8d-484d-8407-0a04ee5dc623" />
 
 ## M2 / Main Menu
-<img width="393" height="852" alt="US 01 01 01" src="https://github.com/user-attachments/assets/5043c37a-bc04-45f9-ba92-5e7e9981bf46" />
+<img width="393" height="852" alt="M2 (1)" src="https://github.com/user-attachments/assets/8ea5b762-29af-4c56-8de7-770a7203d2e5" />
+(1) US 01.12.01 As an entrant, I want to view campsite details by scanning the promotional QR code.
 
 ## M3 / Search and Filter
 <img width="393" height="852" alt="US 01 01 02" src="https://github.com/user-attachments/assets/d3eab2b9-12fc-4cac-919d-6f094aeb17b6" />
@@ -25,29 +26,54 @@ _In progress._
 (1) US 01.01.05 As an entrant, I want to see details of a campsite.
 (2) US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
 (2) US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
+(3) US 01.13.01 As an entrant, I want to give a rating for a campsite.
 
-## M5 / Wait Lists
-<img width="393" height="852" alt="US 01 02 02" src="https://github.com/user-attachments/assets/7c8ff806-de46-447d-a98a-3a746b7ed479" />
+(Note: Only one of the buttons at the bottom can be visible at once. The reservation button only appears if the user has already one a lottery for that campsite and is elligible for a reservation. Otherwise it is the join or leave waitlist button depending on if the user is already in that waitlist.)
+
+## M5 / Lotteries & Wait Lists
+<img width="393" height="852" alt="M5 (1)" src="https://github.com/user-attachments/assets/e7d1c55e-ba5a-4f14-a131-14af67c78387" />
 (1) US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
 (2) US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
 
 ## M6 / Making Reservation
-<img width="393" height="852" alt="US 01 04 01" src="https://github.com/user-attachments/assets/6e55ccd8-5074-472f-aa5f-9dac40ba3119" />
+<img width="393" height="852" alt="M6 (1)" src="https://github.com/user-attachments/assets/955b9d0c-15f6-40fb-9bbf-a53e48353a8f" />
+
+(1) US 01.04.01 As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.
+(2) US 01.04.02 As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.
+(3) US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
+(4, all 3 buttons) US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+
 
 ## M7 / Viewing current reservations
 <img width="393" height="852" alt="US 01 02 02 (1)" src="https://github.com/user-attachments/assets/00a07575-2130-4127-9103-a1a60395766b" />
+(1) US 01.06.01 As an entrant, I want to view a list of my active reservations.
+(2) US 01.07.01 As an entrant, I want to cancel my campsite reservation.
 
 ## M8 / Viewing past reservations
 <img width="393" height="852" alt="US 01 06 02" src="https://github.com/user-attachments/assets/c2b857b1-cd9c-42c5-bcd2-722bbadde283" />
+(Whole Screen) US 01.06.02 As an entrant, I want to view a list of my past reservations.
 
 ## M9 / Cancelling Reservation
 <img width="393" height="852" alt="US 01 07 01" src="https://github.com/user-attachments/assets/b8676a33-1fa9-4fe6-8c2c-ab18a56a5cf7" />
+(1) US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
 
 ## M10 / Notification Center
-<img width="393" height="852" alt="US 01 02 02 (2)" src="https://github.com/user-attachments/assets/5d760337-39db-4373-82fb-5c4ba93d10ba" />
+<img width="393" height="852" alt="M10" src="https://github.com/user-attachments/assets/a7a4a957-0e22-4e53-a08e-2df93d3467f3" />
+(1) US 01.03.01 As an entrant, I want to receive a notification when I win the campsite lottery.
+(2) US 01.03.02 As an entrant, I want to receive a notification when I lose the campsite lottery.
+(3) US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+(4) US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+(Note: (3) is only showing the notification aspect of 01.05.02.)
+(Note: (4) is only showing the notification aspect of 01.07.02.)
+
 
 ## M11 / Account Details
-<img width="393" height="852" alt="01 07 03" src="https://github.com/user-attachments/assets/bed91905-a121-4bda-b1ee-89bede99b48c" />
+<img width="393" height="852" alt="M11" src="https://github.com/user-attachments/assets/9f97eecb-710a-42b0-b2ee-96d15bfc713a" />
+(1) US 01.07.03 As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile.
+(2) US 01.08.01 As an entrant, I want to delete my profile.
+(3) US 01.09.01 As an entrant, I want to be identified by my device, so that I do not have to use a username and password.
+(4) US 01.10.01 As an entrant, I want to opt out of receiving notifications.
+(5) US 01.11.01 As an entrant, I want to see the app policy and guidelines.
 
 ## M12 / Updating Account
 <img width="393" height="852" alt="01 07 03 (1)" src="https://github.com/user-attachments/assets/e6eec6eb-a937-4515-af1b-90aa5e517f2c" />
@@ -55,8 +81,11 @@ _In progress._
 ## M13 / Deleting Account
 <img width="393" height="852" alt="01 08 01" src="https://github.com/user-attachments/assets/c65b40e0-b124-41eb-80f3-ae3bf02bda32" />
 
+## M14 / Campsite Reservation Confirmation
+<img width="393" height="852" alt="M14" src="https://github.com/user-attachments/assets/18526c4b-799c-404d-a02b-a3fefe9e7f8a" />
+(Whole Screen) US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
 
-# Campsite Owner
+# Campsite Owner 
 
 ## Home Page
 <img width="393" height="852" alt="US 02 01 01" src="https://github.com/user-attachments/assets/c30619b1-46bf-40d5-a8c8-a7f0698da6c3" />
