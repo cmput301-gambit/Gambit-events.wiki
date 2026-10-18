@@ -8,6 +8,9 @@ _In progress._
 ## First Time Signup
 <img width="393" height="852" alt="Signup" src="https://github.com/user-attachments/assets/a964b45e-cd8d-484d-8407-0a04ee5dc623" />
 
+## Main Menu
+<img width="393" height="852" alt="US 01 01 01" src="https://github.com/user-attachments/assets/5043c37a-bc04-45f9-ba92-5e7e9981bf46" />
+
 ## Search and Filter
 <img width="393" height="852" alt="US 01 01 02" src="https://github.com/user-attachments/assets/d3eab2b9-12fc-4cac-919d-6f094aeb17b6" />
 
