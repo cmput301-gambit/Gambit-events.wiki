@@ -14,13 +14,22 @@ _In progress._
 ## M3 / Search and Filter
 <img width="393" height="852" alt="US 01 01 02" src="https://github.com/user-attachments/assets/d3eab2b9-12fc-4cac-919d-6f094aeb17b6" />
 
-## M4 / Campsite Details
-<img width="393" height="852" alt="US 01 01 02" src="https://github.com/user-attachments/assets/39ba4db2-f26e-49fe-8194-728e0fa9769c" />
+(1) US 01.01.01 As an entrant, I want to search for campsites.
+(2) US 01.01.02 As an entrant, I want to filter campsites by location, date, and number of guests.
+(3) US 01.01.03 As an entrant, I want to see a list of campsites based on my filters.
+(4) US 01.01.04 As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
 
+
+## M4 / Campsite Details
+<img width="393" height="852" alt="US 01 01 02 (1)" src="https://github.com/user-attachments/assets/01cdb4b8-a154-47e2-bb53-1da261f0d5b2" />
+(1) US 01.01.05 As an entrant, I want to see details of a campsite.
+(2) US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
+(2) US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
 
 ## M5 / Wait Lists
 <img width="393" height="852" alt="US 01 02 02" src="https://github.com/user-attachments/assets/7c8ff806-de46-447d-a98a-3a746b7ed479" />
-
+(1) US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
+(2) US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
 
 ## M6 / Making Reservation
 <img width="393" height="852" alt="US 01 04 01" src="https://github.com/user-attachments/assets/6e55ccd8-5074-472f-aa5f-9dac40ba3119" />
