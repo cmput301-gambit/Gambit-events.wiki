@@ -34,12 +34,14 @@ _In progress._
 * (1) US 01.01.05 As an entrant, I want to see details of a campsite.
 * (2) US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
 * (2) US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
+* (2) US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
 * (3) US 01.13.01 As an entrant, I want to give a rating for a campsite.
 
 (Note: Only one of the buttons at the bottom can be visible at once. The reservation button only appears if the user has already one a lottery for that campsite and is elligible for a reservation. Otherwise it is the join or leave waitlist button depending on if the user is already in that waitlist.)
 
-## M5 / Lotteries & Wait Lists
-<img width="393" height="852" alt="M5 (1)" src="https://github.com/user-attachments/assets/e7d1c55e-ba5a-4f14-a131-14af67c78387" />
+## M5 / Wait Lists
+<img width="393" height="852" alt="M5 (2)" src="https://github.com/user-attachments/assets/5a44cc02-b04a-4273-9bd3-a349821b259b" />
+
 
 ***
 
@@ -73,7 +75,7 @@ _In progress._
 * (Whole Screen) US 01.06.02 As an entrant, I want to view a list of my past reservations.
 
 ## M9 / Cancelling Reservation
-<img width="393" height="852" alt="US 01 07 01" src="https://github.com/user-attachments/assets/b8676a33-1fa9-4fe6-8c2c-ab18a56a5cf7" />
+<img width="393" height="852" alt="M9" src="https://github.com/user-attachments/assets/0c04fe50-3a12-41e3-baed-dbd7d6ae1771" />
 
 ***
 
@@ -106,8 +108,17 @@ _In progress._
 ## M12 / Updating Account
 <img width="393" height="852" alt="01 07 03 (1)" src="https://github.com/user-attachments/assets/e6eec6eb-a937-4515-af1b-90aa5e517f2c" />
 
+***
+
+* (Whole Page) US 01.07.03 As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile.
+
 ## M13 / Deleting Account
 <img width="393" height="852" alt="01 08 01" src="https://github.com/user-attachments/assets/c65b40e0-b124-41eb-80f3-ae3bf02bda32" />
+
+***
+
+* (Whole Page) US 01.08.01 As an entrant, I want to delete my profile.
+
 
 ## M14 / Campsite Reservation Confirmation
 <img width="393" height="852" alt="M14" src="https://github.com/user-attachments/assets/18526c4b-799c-404d-a02b-a3fefe9e7f8a" />
@@ -115,6 +126,21 @@ _In progress._
 ***
 
 * (Whole Screen) US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
+## M15 / QR Code Entry
+<img width="393" height="852" alt="M15" src="https://github.com/user-attachments/assets/e5877cdc-f1cf-4ca2-98e2-9991a964001c" />
+
+***
+
+* (Whole Screen) US 01.12.01 As an entrant, I want to view campsite details by scanning the promotional QR code.
+* (Note: The upload symbol allows for the user to use an image from their photo gallery instead.)
+
+## M16 / Policy and Guidelines
+<img width="393" height="852" alt="M16" src="https://github.com/user-attachments/assets/f32160b1-a875-458c-a29a-77c22e2cafdb" />
+
+
+***
+
+* (Whole Screen) US 01.11.01 As an entrant, I want to see the app policy and guidelines.
 
 # Campsite Owner 
 
