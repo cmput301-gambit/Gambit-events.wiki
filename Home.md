@@ -8,7 +8,7 @@ Team Gambit
 | Deliverable | Page(s) | Owner(s) |
 |---|---|---|
 | 1. Product Backlog | [[Product Backlog]], [Issues](https://github.com/cmput301-gambit/Gambit-events/issues), [Project Board](https://github.com/orgs/cmput301-gambit/projects/3) | Karl Markowski, Yousif Al-Anbaki |
-| 2. UI Mockups and Storyboards | [[UI Mockups and Storyboards]] | Noah Walters, Arien Alabar |
+| 2. UI Mockups and Storyboards | [[UI Mockups]], and [[Storyboards]] | Noah Walters, Arien Alabar |
 | 3. Object-Oriented Analysis | [[CRC Cards]] | Muhanad Sawalha |
 | 4. Tool Use | [[Tool Use]], [Commit history](https://github.com/cmput301-gambit/Gambit-events/graphs/contributors), [Wiki history](https://github.com/cmput301-gambit/Gambit-events/wiki/_history) | Avnil Sharma |
 
