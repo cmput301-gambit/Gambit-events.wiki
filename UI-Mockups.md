@@ -200,14 +200,81 @@ _In progress._
 
 
 # Admin
-<img width="393" height="852" alt="US 03 01 01-1" src="https://github.com/user-attachments/assets/0c7c1175-5586-4d07-bb4c-7c3bdc3ea58f" />
-<img width="393" height="852" alt="US 03 01 01-2" src="https://github.com/user-attachments/assets/d921b68b-4f14-4c52-915c-6959641a95eb" />
-<img width="393" height="852" alt="US 03 01 01-3" src="https://github.com/user-attachments/assets/6c599b73-9af9-47dc-a8a3-ed2b7a205afe" />
-<img width="393" height="852" alt="US 03 01 01-4" src="https://github.com/user-attachments/assets/e43e6204-ada0-44d8-8a43-b6ed08e0d57a" />
-<img width="393" height="852" alt="US 03 01 01-5" src="https://github.com/user-attachments/assets/b30e4aa0-366a-4d79-a56f-88a746a26d7f" />
-<img width="393" height="852" alt="US 03 01 01-6" src="https://github.com/user-attachments/assets/f38e51e0-caeb-4c04-847a-7390a193c22f" />
-<img width="393" height="852" alt="US 03 01 01" src="https://github.com/user-attachments/assets/4b52a8a9-940b-4d8f-94db-889930a45f22" />
-<img width="393" height="852" alt="US 03 07 01" src="https://github.com/user-attachments/assets/eb118192-9bc2-41dc-9d8e-670b37f10421" />
-<img width="393" height="852" alt="US 03 11 01" src="https://github.com/user-attachments/assets/48f0a6d7-ea49-4c8c-9972-2f0d7435f363" />
+## M40 / Admin Home Page
+<img width="393" height="852" alt="M40" src="https://github.com/user-attachments/assets/1865ac10-91cd-454e-9956-3f0d6c08310a" />
+
+## M41 / Browse Campsite & Notifications
+<img width="393" height="852" alt="M41" src="https://github.com/user-attachments/assets/591fb65d-d0dc-4e2a-a58e-69d347c3f735" />
+
+## M42 / Campsite List
+<img width="393" height="852" alt="M42" src="https://github.com/user-attachments/assets/b3fb2477-4b77-418e-a9f7-2427a05e1537" />
 
 
+***
+
+* (1) US 03.04.01 As an admin, I want to browse campsites.
+
+## M43 / Campsite Removal
+<img width="393" height="852" alt="M43" src="https://github.com/user-attachments/assets/9f72b3d2-0621-482f-a377-c655dddc4104" />
+
+***
+
+* (1) US 03.01.01 As an admin, I want to remove registered campsites.
+
+## M44 / Changing Role
+<img width="393" height="852" alt="M44 (1)" src="https://github.com/user-attachments/assets/76991e75-025e-4c9c-9c21-701171c563d9" />
+
+***
+
+* (1) US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
+(Note: The two buttons for "Campsite Owner" and "Camper" are toggleable.)
+
+## M45 / View all Notifications
+<img width="393" height="852" alt="M45" src="https://github.com/user-attachments/assets/775a2c6c-787c-4a13-be6b-a8b41af6e4ea" />
+
+***
+
+* (1) US 03.08.01 As an admin, I want to review logs of all notifications.
+
+## M46 / View Message Logs for Campsite
+<img width="393" height="852" alt="M46" src="https://github.com/user-attachments/assets/0d46628d-bb33-433e-90b3-4b9afaefba49" />
+
+
+***
+
+* (1) US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
+
+## M47 / User List
+<img width="393" height="852" alt="M47" src="https://github.com/user-attachments/assets/bd32e0a1-c8c1-4e56-bbb6-fd38efe6a65c" />
+
+***
+
+* (1) US 03.05.01 As an admin, I want to browse profiles.
+
+## M48 / Remove Campsite Owner
+<img width="393" height="852" alt="M48" src="https://github.com/user-attachments/assets/79047b1d-7d21-4287-a507-11b2553fe636" />
+
+***
+
+* (1) US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
+
+## M49 / Remove Profile
+<img width="393" height="852" alt="M49" src="https://github.com/user-attachments/assets/f634e595-2b7b-4245-a443-4386463e0a8b" />
+
+***
+
+* (1) US 03.02.01 As an admin, I want to remove profiles.
+
+## M50 / Browse Uploaded Images
+<img width="393" height="852" alt="M50" src="https://github.com/user-attachments/assets/08735b80-446a-40fe-b0d9-21486e4e7e54" />
+
+***
+
+* (1) US 03.06.01 As an admin, I want to browse uploaded images so I can remove them if necessary.
+
+## M51 / Remove Uploaded Image
+<img width="393" height="852" alt="M51" src="https://github.com/user-attachments/assets/c2413da5-f8b8-454c-aba5-c42073161de0" />
+
+***
+
+* (1) US 03.03.01 As an admin, I want to remove images.
