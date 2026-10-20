@@ -1,7 +1,6 @@
 # Product Backlog
 Owners: Karl Markowski, Yousif Al-Anbaki
 
-_In progress._
 
 # Entrants #
 | US # | Points | Risk | Halfway |
