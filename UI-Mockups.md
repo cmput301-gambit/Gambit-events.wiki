@@ -1,7 +1,7 @@
 # UI Mockups and Storyboards
 Owners: Arien Alabar, Noah Walters
 
-_In progress._
+UI Mockups created from Figma and labelled M1-M51. Each are labelled with red dots and numbers of the user story they're referencing. Some wireframe values have been combined depending on the general user flow at hand. 
 
 # Entrant
 
