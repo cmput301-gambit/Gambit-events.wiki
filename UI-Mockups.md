@@ -144,10 +144,15 @@ _In progress._
 
 # Campsite Owner 
 
-## Home Page
-<img width="393" height="852" alt="US 02 01 01" src="https://github.com/user-attachments/assets/c30619b1-46bf-40d5-a8c8-a7f0698da6c3" />
+## M17 / Campsite Owner Landing Page
+<img width="393" height="852" alt="M16" src="https://github.com/user-attachments/assets/17a53238-6fbe-405c-af9f-9bb5b1356a80" />
 
-## Registering Campsite
+***
+* (1) US 02.01.01 As a campsite owner, I want to register my campsite with the app.
+* (2) US 02.03.01 As a campsite owner, I want to view a list of my campsites.
+
+
+## M18 / Registering Campsite
 
 ## Setting Registration/Capacity & Booking Period
 <img width="393" height="852" alt="US 02 01 01-6" src="https://github.com/user-attachments/assets/c08b4dce-4b02-47ee-8c02-d8ae6d337b22" />
