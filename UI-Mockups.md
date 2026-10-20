@@ -152,14 +152,14 @@ _In progress._
 * (2) US 02.03.01 As a campsite owner, I want to view a list of my campsites.
 
 
-## M18 / Registering Campsite
+## M18, M19 / Registering Campsite
 <img width="393" height="852" alt="M17" src="https://github.com/user-attachments/assets/d4ff3d8b-9862-4060-a8ee-99f97c99f9f5" />
 <img width="393" height="852" alt="M18" src="https://github.com/user-attachments/assets/6e839c9f-c56c-41d2-86d0-51d001cb2dc5" />
 
 ***
 * (Whole Screen) US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
 
-## M19 / List of Campsites
+## M20 / List of Campsites
 <img width="393" height="852" alt="M21" src="https://github.com/user-attachments/assets/4536f3cd-2cad-40e9-8b4e-f765646ba13d" />
 
 ***
@@ -167,14 +167,14 @@ _In progress._
 * (1) US 02.01.03 As a campsite owner, I want to update details about my campsite.
 * (2) US 02.01.04 As a campsite owner, I want to view details of my campsite.
 
-## M20 / Edit Campsite Details
+## M21, M22 / Edit Campsite Details
 <img width="393" height="852" alt="M22" src="https://github.com/user-attachments/assets/71e81274-8a12-40fd-bd55-dd03e15d7c4f" />
 <img width="393" height="852" alt="M23" src="https://github.com/user-attachments/assets/befe997f-4ec8-4356-bf98-6b7ccb133923" />
 
 ***
 * (Whole Screen) US 02.01.03 As a campsite owner, I want to update details about my campsite.
 
-## M21 / Details of Campsite & QR code Generator
+## M23, M24 / Details of Campsite & QR code Generator
 <img width="393" height="852" alt="M24" src="https://github.com/user-attachments/assets/8ade17a0-e768-4fdf-98e9-caf45c2bb1ee" />
 <img width="393" height="852" alt="M24-1" src="https://github.com/user-attachments/assets/d89bf690-420a-41c7-b0cd-fd92e3221bdd" />
 
@@ -183,26 +183,26 @@ _In progress._
 * (Whole Screen) US 02.01.04 As a campsite owner, I want to view details of my campsite.
 * (1) US 02.02.01 As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.
 
-## M22 / Setting Up Registration, Lottery & Booking Period
+## M25, M26, M27 / Setting Up Registration, Lottery & Booking Period
 <img width="393" height="852" alt="M19" src="https://github.com/user-attachments/assets/03fa948e-009c-4038-bdf5-01c92d3b6641" />
 <img width="393" height="852" alt="M20" src="https://github.com/user-attachments/assets/90521c2c-b2b8-4117-ad9a-3b9945d9f667" />
 <img width="393" height="852" alt="M38" src="https://github.com/user-attachments/assets/e0fa56af-d670-4b71-9499-4a9b08ff17e3" />
 
 ***
 
-M22-1
+M25
 * (1) US 02.04.03 As a campsite owner, I want to set a registration period.
 * (2) US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lottery waitlist.
 * (3) US 02.04.05 As a campsite owner, I want to set the number of lottery winners.
 
-M22-2
+M26
 * (1) US 02.04.01 As a campsite owner, I want to list my campsite in a lottery for a certain period.
 * (2) US 02.04.04 As a campsite owner, I want to set a booking period.
 
-M22-3
+M27
 * (Whole Screen) US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
 
-## M23 / Updating Lottery Period
+## M28, M29 / Updating Lottery Period
 <img width="393" height="852" alt="M25" src="https://github.com/user-attachments/assets/3ebf4f56-384b-41ce-b481-e8007b77531d" />
 <img width="393" height="852" alt="M38" src="https://github.com/user-attachments/assets/15d6e616-d1ff-4fb7-822f-08c88eb74956" />
 
@@ -210,7 +210,7 @@ M22-3
 
 * (Whole Screen) US 02.04.06 As a campsite owner, I want to update my campsite lottery listing.
 
-## M24 / Lottery Winner Selection
+## M30 / Lottery Winner Selection
 <img width="393" height="852" alt="M40" src="https://github.com/user-attachments/assets/874c2555-0b51-4e1d-9434-bd8fdf03a63c" />
 
 ***
@@ -218,7 +218,7 @@ M22-3
 
 * (Whole Screen) US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
 
-## M25 / Booked Dates for Campsite
+## M31 / Booked Dates for Campsite
 <img width="393" height="852" alt="Group 72" src="https://github.com/user-attachments/assets/b048aac1-a6d2-45f4-9a0d-e7c9d688f396" />
 
 ***
@@ -226,21 +226,21 @@ M22-3
 * (Whole Screen) US 02.06.01 As a campsite owner, I want to view the currently booked dates for my campsite.
 
 
-## M26 / Reservations 
+## M32, M33 / Reservations 
 <img width="393" height="852" alt="M27" src="https://github.com/user-attachments/assets/5c899a93-d43d-4315-bbd7-03ced3dc519d" />
 <img width="393" height="852" alt="M28" src="https://github.com/user-attachments/assets/6147a8c4-8883-4c38-94a0-a79444b18028" />
 
 ***
-M26-1
+M32
 * (1) US 02.07.01 As a campsite owner, I want to view a list of active reservations.
 * (2) US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
 
-M26-2
+M33
 * (1) US 02.07.02 As a campsite owner, I want to view a list of past reservations.
 * (2) US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
 * (3) US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
 
-## M27 / Profile 
+## M34 / Profile 
 <img width="393" height="852" alt="M30" src="https://github.com/user-attachments/assets/729148e0-1419-4f38-acde-1402fd6b32a6" />
 
 ***
@@ -248,7 +248,7 @@ M26-2
 * (1) US 02.11.01 As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.
 * (2) US 02.08.01 As a campsite owner, I want to reject a reservation.
 
-## M28 / Notifications
+## M35, M36 / Notifications
 <img width="393" height="852" alt="M34" src="https://github.com/user-attachments/assets/e0be95d7-d98c-460c-a80c-a1c22b86a6c4" />
 <img width="393" height="852" alt="M35" src="https://github.com/user-attachments/assets/c40c5872-aed3-4721-8f85-d094a5b25bcd" />
 
