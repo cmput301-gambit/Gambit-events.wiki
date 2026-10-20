@@ -5,17 +5,17 @@ Owners: Karl Markowski, Yousif Al-Anbaki
 # Entrants #
 | US # | Points | Risk | Halfway |
 |------|--------|------|---------|
-| 01.01.01 | 1 | Low | Yes |
+| 01.01.01 | 2 | Low | Yes |
 | 01.01.02 | 1 | Low | Yes |
-| 01.01.03 | 2 | Low | Yes |
-| 01.01.04 | 1 | Low | Yes |
+| 01.01.03 | 1 | Low | Yes |
+| 01.01.04 | 2 | Low | Yes |
 | 01.01.05 | 2 | Medium | Yes |
 | 01.01.06 | 2 | Medium | Yes |
 | 01.02.01 | 2 | Medium | Yes |
 | 01.02.02 | 1 | Low | Yes |
-| 01.03.01 | 3 | Low | Yes |
-| 01.03.02 | 3 | Low | Yes |
-| 01.04.01 | 2 | Low | Yes |
+| 01.03.01 | 2 | Medium | Yes |
+| 01.03.02 | 2 | Medium | Yes |
+| 01.04.01 | 1 | Low | Yes |
 | 01.04.02 | 2 | Low | No |
 | 01.04.03 | 1 | Low | Yes |
 | 01.05.01 | 2 | Low | Yes |
@@ -25,9 +25,9 @@ Owners: Karl Markowski, Yousif Al-Anbaki
 | 01.07.01 | 1 | Low | Yes |
 | 01.07.02 | 2 | Medium | No |
 | 01.07.03 | 2 | Low | Yes |
-| 01.08.01 | 2 | High | No |
+| 01.08.01 | 2 | Medium | No |
 | 01.09.01 | 2 | Low | Yes |
-| 01.10.01 | 2 | Medium | No |
+| 01.10.01 | 1 | Low | No |
 | 01.11.01 | 2 | Low | No |
 | 01.12.01 | 3 | Medium | No |
 | 01.13.01 | 2 | Medium | No |
@@ -64,8 +64,8 @@ Owners: Karl Markowski, Yousif Al-Anbaki
 | US # | Points | Risk | Halfway |
 |------|--------|------|---------|
 | 03.01.01 | 2 | Low | Yes |
-| 03.02.01 | 3 | Medium | No |
-| 03.03.01 | 1 | Medium | No |
+| 03.02.01 | 2 | Medium | No |
+| 03.03.01 | 2 | Medium | No |
 | 03.04.01 | 2 | Medium | Yes |
 | 03.05.01 | 2 | Low | No |
 | 03.06.01 | 2 | Low | No |
