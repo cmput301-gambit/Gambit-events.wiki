@@ -202,8 +202,60 @@ M22-2
 M22-3
 * (Whole Screen) US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
 
+## M23 / Updating Lottery Period
+<img width="393" height="852" alt="M25" src="https://github.com/user-attachments/assets/3ebf4f56-384b-41ce-b481-e8007b77531d" />
+<img width="393" height="852" alt="M38" src="https://github.com/user-attachments/assets/15d6e616-d1ff-4fb7-822f-08c88eb74956" />
+
+***
+
+* (Whole Screen) US 02.04.06 As a campsite owner, I want to update my campsite lottery listing.
+
+## M24 / Lottery Winner Selection
+<img width="393" height="852" alt="M40" src="https://github.com/user-attachments/assets/874c2555-0b51-4e1d-9434-bd8fdf03a63c" />
+
+***
 
 
+* (Whole Screen) US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
+
+## M25 / Booked Dates for Campsite
+<img width="393" height="852" alt="Group 72" src="https://github.com/user-attachments/assets/b048aac1-a6d2-45f4-9a0d-e7c9d688f396" />
+
+***
+
+* (Whole Screen) US 02.06.01 As a campsite owner, I want to view the currently booked dates for my campsite.
+
+
+## M26 / Reservations 
+<img width="393" height="852" alt="M27" src="https://github.com/user-attachments/assets/5c899a93-d43d-4315-bbd7-03ced3dc519d" />
+<img width="393" height="852" alt="M28" src="https://github.com/user-attachments/assets/6147a8c4-8883-4c38-94a0-a79444b18028" />
+
+***
+M26-1
+* (1) US 02.07.01 As a campsite owner, I want to view a list of active reservations.
+* (2) US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
+
+M26-2
+* (1) US 02.07.02 As a campsite owner, I want to view a list of past reservations.
+* (2) US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
+* (3) US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
+
+## M27 / Profile 
+<img width="393" height="852" alt="M30" src="https://github.com/user-attachments/assets/729148e0-1419-4f38-acde-1402fd6b32a6" />
+
+***
+
+* (1) US 02.11.01 As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.
+* (2) US 02.08.01 As a campsite owner, I want to reject a reservation.
+
+## M28 / Notifications
+<img width="393" height="852" alt="M34" src="https://github.com/user-attachments/assets/e0be95d7-d98c-460c-a80c-a1c22b86a6c4" />
+<img width="393" height="852" alt="M35" src="https://github.com/user-attachments/assets/c40c5872-aed3-4721-8f85-d094a5b25bcd" />
+
+*** 
+
+* (1) US 02.10.02 As a campsite owner, I want to view a list of all notifications I have sent.
+* (2) US 02.10.01 As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery.
 
 
 
