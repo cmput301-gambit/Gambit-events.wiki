@@ -184,24 +184,27 @@ UI Mockups created from Figma and labelled M1-M51. Each are labelled with red do
 * (1) US 02.02.01 As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.
 
 ## M25, M26, M27 / Setting Up Registration, Lottery & Booking Period
+<img width="393" height="852" alt="Group 71" src="https://github.com/user-attachments/assets/82c12ed9-4bdd-4ff2-bc23-8d44664f6fea" />
 <img width="393" height="852" alt="M19" src="https://github.com/user-attachments/assets/03fa948e-009c-4038-bdf5-01c92d3b6641" />
 <img width="393" height="852" alt="M20" src="https://github.com/user-attachments/assets/90521c2c-b2b8-4117-ad9a-3b9945d9f667" />
-<img width="393" height="852" alt="Group 71" src="https://github.com/user-attachments/assets/82c12ed9-4bdd-4ff2-bc23-8d44664f6fea" />
+
 
 
 ***
 
 M25
+* (Whole Screen) US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
+
+M26
 * (1) US 02.04.03 As a campsite owner, I want to set a registration period.
 * (2) US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lottery waitlist.
 * (3) US 02.04.05 As a campsite owner, I want to set the number of lottery winners.
 
-M26
+M27
 * (1) US 02.04.01 As a campsite owner, I want to list my campsite in a lottery for a certain period.
 * (2) US 02.04.04 As a campsite owner, I want to set a booking period.
 
-M27
-* (Whole Screen) US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
+
 
 ## M28, M29 / Updating Lottery Period
 <img width="393" height="852" alt="M25" src="https://github.com/user-attachments/assets/3ebf4f56-384b-41ce-b481-e8007b77531d" />
