@@ -153,6 +153,11 @@ _In progress._
 
 
 ## M18 / Registering Campsite
+<img width="393" height="852" alt="M17" src="https://github.com/user-attachments/assets/d4ff3d8b-9862-4060-a8ee-99f97c99f9f5" />
+<img width="393" height="852" alt="M18" src="https://github.com/user-attachments/assets/6e839c9f-c56c-41d2-86d0-51d001cb2dc5" />
+
+***
+* (Whole Screen) US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
 
 ## Setting Registration/Capacity & Booking Period
 <img width="393" height="852" alt="US 02 01 01-6" src="https://github.com/user-attachments/assets/c08b4dce-4b02-47ee-8c02-d8ae6d337b22" />
