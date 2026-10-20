@@ -16,8 +16,8 @@ Owner: Avnil Sharma
 |---|---|
 | Product backlog | One GitHub Issue per user story [Issues](https://github.com/cmput301-gambit/Gambit-events/issues) & [Product Backlog](https://github.com/cmput301-gambit/Gambit-events/wiki/Product-Backlog) |
 | Task tracking | [Project Board](https://github.com/orgs/cmput301-gambit/projects/3) |
-| Mockups, storyboards, CRC cards | [UI Mockups and Storyboards](https://github.com/cmput301-gambit/Gambit-events/wiki/UI-Mockups-and-Storyboards) & [CRC Cards](https://github.com/cmput301-gambit/Gambit-events/wiki/CRC-Cards) |
-| Team members | [doc/team.txt](https://github.com/cmput301-gambit/Gambit-events/blob/main/doc/teams.txt) and [README](https://github.com/cmput301-gambit/Gambit-events) |
+| Mockups, storyboards, CRC cards | [UI Mockups](https://github.com/cmput301-gambit/Gambit-events/wiki/UI-Mockups), [Storyboards](https://github.com/cmput301-gambit/Gambit-events/wiki/Storyboards) & [CRC Cards](https://github.com/cmput301-gambit/Gambit-events/wiki/CRC-Cards) |
+| Team members | [doc/team.txt](https://github.com/cmput301-gambit/Gambit-events/blob/main/doc/teams.txt) & [README](https://github.com/cmput301-gambit/Gambit-events) |
 | Licence | [LICENSE](https://github.com/cmput301-gambit/Gambit-events/blob/main/LICENSE.md) (Apache 2.0) |
 
 ## Issues
