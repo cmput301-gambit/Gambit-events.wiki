@@ -22,9 +22,9 @@ Team Gambit
 
 ## Key Dates
 
-| Event | When |
-|---|---|
-| Full check with TA **Complete** | 2026-10-14 17:00 |
-| Part 2 due | 2026-10-20 17:00 |
-| Peer review form (everyone, individually, on Canvas) | 2026-10-21 17:00 |
-| Part 3 Halfway due | 2026-11-06 17:00 |
+| Event | When | Status |
+|---|---|---|
+| Part 2 Preliminary Check | 2026-10-14 17:00 | **Complete** |
+| Part 2 due | 2026-10-20 17:00 | |
+| Peer review form (everyone, individually, on Canvas) | 2026-10-21 17:00 | |
+| Part 3 Halfway due | 2026-11-06 17:00 | |
