@@ -222,7 +222,7 @@ _In progress._
 * (1) US 03.01.01 As an admin, I want to remove registered campsites.
 
 ## M44 / Changing Role
-<img width="393" height="852" alt="M44 (1)" src="https://github.com/user-attachments/assets/76991e75-025e-4c9c-9c21-701171c563d9" />
+<img width="393" height="852" alt="M44 (2)" src="https://github.com/user-attachments/assets/9c2bfec4-594c-4a57-8033-af82ba109f66" />
 
 ***
 
