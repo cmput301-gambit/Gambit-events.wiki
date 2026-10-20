@@ -159,36 +159,32 @@ _In progress._
 ***
 * (Whole Screen) US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
 
-## Setting Registration/Capacity & Booking Period
-<img width="393" height="852" alt="US 02 01 01-6" src="https://github.com/user-attachments/assets/c08b4dce-4b02-47ee-8c02-d8ae6d337b22" />
-<img width="393" height="852" alt="US 02 01 01-7" src="https://github.com/user-attachments/assets/02b082fa-3e3d-4a04-af2c-8f92d538c895" />
-<img width="393" height="852" alt="US 02 01 01-8" src="https://github.com/user-attachments/assets/ae52d7a7-7e2b-4323-a972-a8aa07af8f2a" />
-<img width="393" height="852" alt="US 02 01 01-9" src="https://github.com/user-attachments/assets/11f6b3fd-c396-4245-aa8c-9ab4074ad8c1" />
+## M19 / List of Campsites
+<img width="393" height="852" alt="M21" src="https://github.com/user-attachments/assets/4536f3cd-2cad-40e9-8b4e-f765646ba13d" />
 
-## Camplist
-<img width="393" height="852" alt="US 02 01 01-1" src="https://github.com/user-attachments/assets/78b65dc9-623e-4981-859a-436e643941fd" />
-<img width="393" height="852" alt="US 02 01 04" src="https://github.com/user-attachments/assets/ef126639-6e1a-428b-b75b-02469fbc1ff0" />
+***
+* (Whole Screen) US 02.03.01 As a campsite owner, I want to view a list of my campsites.
+* (1) US 02.01.03 As a campsite owner, I want to update details about my campsite.
+* (2) US 02.01.04 As a campsite owner, I want to view details of my campsite.
+
+## M20 / Edit Campsite Details
+<img width="393" height="852" alt="M22" src="https://github.com/user-attachments/assets/71e81274-8a12-40fd-bd55-dd03e15d7c4f" />
+<img width="393" height="852" alt="M23" src="https://github.com/user-attachments/assets/befe997f-4ec8-4356-bf98-6b7ccb133923" />
+
+***
+* (Whole Screen) US 02.01.03 As a campsite owner, I want to update details about my campsite.
+
+## M21 / Details of Campsite & QR code Generator
+<img width="393" height="852" alt="M24" src="https://github.com/user-attachments/assets/8ade17a0-e768-4fdf-98e9-caf45c2bb1ee" />
+<img width="393" height="852" alt="M24-1" src="https://github.com/user-attachments/assets/d89bf690-420a-41c7-b0cd-fd92e3221bdd" />
 
 
-## Edit Camplist 
-<img width="393" height="852" alt="US 02 01 01-2" src="https://github.com/user-attachments/assets/5ccdd42c-7560-4d01-aade-da882ea253f9" />
-<img width="393" height="852" alt="US 02 01 01-3" src="https://github.com/user-attachments/assets/68568100-26f1-409b-a014-e5a8bd7ef765" />
-<img width="393" height="852" alt="US 02 01 01-4" src="https://github.com/user-attachments/assets/66042f47-e15c-41f7-a80d-85095c7f5448" />
-<img width="393" height="852" alt="US 02 01 01-5" src="https://github.com/user-attachments/assets/225b1943-bd13-434a-bf0f-91341552785b" />
+***
+* (Whole Screen) US 02.01.04 As a campsite owner, I want to view details of my campsite.
+* (1) US 02.02.01 As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.
 
 
-## Edit Lottery/Booking 
 
-## All Reservations
-<img width="393" height="852" alt="US 02 01 01-10" src="https://github.com/user-attachments/assets/90cdc921-7245-4c1c-be5c-1df618049028" />
-<img width="393" height="852" alt="US 02 01 01-16" src="https://github.com/user-attachments/assets/1f9e582b-8919-401a-a058-bb8d9d30d022" />
-
-## Profile & Policy
-<img width="393" height="852" alt="US 02 01 01-13" src="https://github.com/user-attachments/assets/a28d9ced-a670-447d-a222-6420bf7efd00" />
-<img width="393" height="852" alt="US 02 01 01-14" src="https://github.com/user-attachments/assets/abdc9ee9-cc70-448f-9e13-313f8fe18f6b" />
-
-## Chat 
-<img width="393" height="852" alt="US 02 01 01-15" src="https://github.com/user-attachments/assets/2fba3cf6-a2ff-4105-be06-3fe737a470dd" />
 
 
 
