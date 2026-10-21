@@ -25,6 +25,6 @@ Team Gambit
 | Event | When | Status |
 |---|---|---|
 | Part 2 Preliminary Check | 2026-10-14 17:00 | **Complete** |
-| Part 2 due | 2026-10-20 17:00 | |
-| Peer review form (everyone, individually, on Canvas) | 2026-10-21 17:00 | |
-| Part 3 Halfway due | 2026-11-06 17:00 | |
+| Part 2 due | 2026-10-20 17:00 | **Complete** |
+| Peer review form (everyone, individually, on Canvas) | 2026-10-21 17:00 | **Complete** |
+| Part 3 Halfway due | 2026-11-06 17:00 | *In Progress* |
