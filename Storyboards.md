@@ -9,5 +9,5 @@ Below are storyboards to represent all user page traversal for each role.
 
 
 ## Admin
-<img width="1197" height="696" alt="301ProjectPart2AdminV2 drawio" src="https://github.com/user-attachments/assets/d2e577c5-e058-4bd2-ac0f-446ed0e0500b" />
+<img width="1197" alt="301ProjectPart2AdminV2 drawio" src="https://github.com/user-attachments/assets/d2e577c5-e058-4bd2-ac0f-446ed0e0500b" />
 
