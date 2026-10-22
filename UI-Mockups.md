@@ -270,28 +270,16 @@ M33
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Admin
 ## M40 / Admin Home Page
 <img width="393" height="852" alt="M40" src="https://github.com/user-attachments/assets/1865ac10-91cd-454e-9956-3f0d6c08310a" />
 
 ## M41 / Browse Campsite & Notifications
-<img width="393" height="852" alt="M41" src="https://github.com/user-attachments/assets/591fb65d-d0dc-4e2a-a58e-69d347c3f735" />
+<img width="393" height="852" alt="M41 (1)" src="https://github.com/user-attachments/assets/cfc16177-aede-47be-a946-6e37d6a592a6" />
+
 
 ## M42 / Campsite List
-<img width="393" height="852" alt="M42" src="https://github.com/user-attachments/assets/b3fb2477-4b77-418e-a9f7-2427a05e1537" />
+<img width="393" height="852" alt="M42 (1)" src="https://github.com/user-attachments/assets/017b0096-f1e7-48ee-86b9-9e7e6b739fd3" />
 
 
 ***
@@ -299,14 +287,14 @@ M33
 * (1) US 03.04.01 As an admin, I want to browse campsites.
 
 ## M43 / Campsite Removal
-<img width="393" height="852" alt="M43" src="https://github.com/user-attachments/assets/9f72b3d2-0621-482f-a377-c655dddc4104" />
+<img width="393" height="852" alt="M43 (1)" src="https://github.com/user-attachments/assets/6a782434-9cff-4edd-ac04-263756981520" />
 
 ***
 
 * (1) US 03.01.01 As an admin, I want to remove registered campsites.
 
 ## M44 / Changing Role
-<img width="393" height="852" alt="M44 (2)" src="https://github.com/user-attachments/assets/9c2bfec4-594c-4a57-8033-af82ba109f66" />
+<img width="393" height="852" alt="M44 (3)" src="https://github.com/user-attachments/assets/e4bca5f7-e1f9-48fd-be61-fdf6d18cc116" />
 
 ***
 
@@ -314,50 +302,49 @@ M33
 (Note: The two buttons for "Campsite Owner" and "Camper" are toggleable.)
 
 ## M45 / View all Notifications
-<img width="393" height="852" alt="M45" src="https://github.com/user-attachments/assets/775a2c6c-787c-4a13-be6b-a8b41af6e4ea" />
+<img width="393" height="852" alt="M45 (1)" src="https://github.com/user-attachments/assets/e628fe56-99a5-4938-9729-4d2a7ca23f74" />
 
 ***
 
 * (1) US 03.08.01 As an admin, I want to review logs of all notifications.
 
 ## M46 / View Message Logs for Campsite
-<img width="393" height="852" alt="M46" src="https://github.com/user-attachments/assets/0d46628d-bb33-433e-90b3-4b9afaefba49" />
-
+<img width="393" height="852" alt="M46 (1)" src="https://github.com/user-attachments/assets/1c259503-e07b-4537-a910-1f775276604d" />
 
 ***
 
 * (1) US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
 ## M47 / User List
-<img width="393" height="852" alt="M47" src="https://github.com/user-attachments/assets/bd32e0a1-c8c1-4e56-bbb6-fd38efe6a65c" />
+<img width="393" height="852" alt="M47 (1)" src="https://github.com/user-attachments/assets/0728674d-53ed-46e9-a882-1455b7163aa7" />
 
 ***
 
 * (1) US 03.05.01 As an admin, I want to browse profiles.
 
 ## M48 / Remove Campsite Owner
-<img width="393" height="852" alt="M48" src="https://github.com/user-attachments/assets/79047b1d-7d21-4287-a507-11b2553fe636" />
+<img width="393" height="852" alt="M48 (1)" src="https://github.com/user-attachments/assets/2cac6e8c-21d5-4dbc-aeac-55ac04576c06" />
 
 ***
 
 * (1) US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
 
 ## M49 / Remove Profile
-<img width="393" height="852" alt="M49" src="https://github.com/user-attachments/assets/f634e595-2b7b-4245-a443-4386463e0a8b" />
+<img width="393" height="852" alt="M49 (1)" src="https://github.com/user-attachments/assets/8ef8348b-10be-4cab-ba83-6311f7b95cdd" />
 
 ***
 
 * (1) US 03.02.01 As an admin, I want to remove profiles.
 
 ## M50 / Browse Uploaded Images
-<img width="393" height="852" alt="M50" src="https://github.com/user-attachments/assets/08735b80-446a-40fe-b0d9-21486e4e7e54" />
+<img width="393" height="852" alt="M50 (1)" src="https://github.com/user-attachments/assets/8da69cba-03d3-41bf-bb35-1a6c36f8c3dc" />
 
 ***
 
 * (1) US 03.06.01 As an admin, I want to browse uploaded images so I can remove them if necessary.
 
 ## M51 / Remove Uploaded Image
-<img width="393" height="852" alt="M51" src="https://github.com/user-attachments/assets/c2413da5-f8b8-454c-aba5-c42073161de0" />
+<img width="393" height="852" alt="M51 (1)" src="https://github.com/user-attachments/assets/a2754e1b-5842-41d6-91f3-103c540afc20" />
 
 ***
 
