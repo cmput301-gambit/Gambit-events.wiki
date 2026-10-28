@@ -14,7 +14,7 @@ It needs two setup steps: a notification channel (a category like "Lottery resul
 We are not using Firebase Cloud Messaging for now (see risks).
 
 ## Risks
-- If the app is closed, we can't send a phone notification. That needs a server running all the time, and we don't have one. Firebase has one (Cloud Functions), but I think it needs the paid plan. The person still sees their message next time they open the app.
+- If the app is fully closed, we can't show a phone notification. Sending one to a closed app needs Firebase Cloud Messaging and a separate server that is always running to send it, and we don't have one. Firebase has one (Cloud Functions), but I think it needs the paid plan. The notification still works if the app is open or running in the background, and the person always sees their message in the inbox next time they open the app.
 - If the user says no to notifications, they won't get the phone notification, but the message is still in their inbox.
 - The draw is what creates the messages, and someone else is building it. We need to agree on what goes in each message so our code works together.
 
