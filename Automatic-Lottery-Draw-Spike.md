@@ -1,5 +1,7 @@
 In order to schedule notifications across multiple devices, regardless of whether the devices of the entrants and campsite owners are off or on, we need a consistent way to process and send notifications to the app's users.
 
+[#66](../issues/66)
+
 ## Automatic Lottery Draw Options
 
 Firebase
