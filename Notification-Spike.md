@@ -19,4 +19,4 @@ We are not using Firebase Cloud Messaging for now (see risks).
 - The draw is what creates the messages, and someone else is building it. We need to agree on what goes in each message so our code works together.
 
 ## Decision for halfway
-Build the inbox first, since it always works. Add phone notifications after halfway if we have time.
+For halfway, the inbox is how entrants receive their win or lose notification, so it covers US 01.03.01 and 01.03.02. We build it first because it always works, even if the app was closed or notifications are turned off. Phone notifications (NotificationCompat) are an extra. We add them before halfway if we have time, otherwise after.
