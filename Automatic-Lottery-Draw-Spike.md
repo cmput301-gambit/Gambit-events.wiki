@@ -16,3 +16,12 @@ draw-on-next-open fallback:
 - Would draw the lotteries when the campsite owner opens their app next.
 - Would provide inconsistent times or missed lotteries depending on when/if the campsite owner opens their app.
 - This would be a fallback and should not be considered as our primary method for scheduling notifications.
+
+## Recommended Approach
+By using Firebase we are able to ignore the current states of the campsite owners and entrants, which will allow consistent and safe lottery draws with minimal risk of unexpected behaviour.
+
+Firebase includes a onSchedule handler, which we are able to set, to allow our server to run functions at specific times. An example used in the Firebase documentation explored clearing inactive user accounts once daily. Which would be straightforward to modify such that instead of clearing inactive user accounts it checks what lotteries have ended that day, split the entrants into winners and losers, and send relevant notifications.
+
+## Caveat
+The primary difficulty would be that onSchedule would not be able to interact with our android apps directly. 
+The solution we are able to implement is move the logic that draws lottery winners randomly from the lottery class into our Firebase. So instead of lottery winners being drawn from a function within the app, the Firebase takes the lists of entrants (which will already be stored in Firebase) and will randomly take the correct amount of random entrants and put them into the winner and loser categories. Then everytime our android app starts up, after a notification refresh, or after a certain amount of time, we'd be able to have the app fetch that user's notifications and process additional data outside of Firebase.
