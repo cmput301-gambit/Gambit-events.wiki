@@ -8,8 +8,8 @@ Each lottery decides who gets a notification. Once the registration period ends,
 When someone opens the app, it shows all the messages saved for their ID as a list, like an inbox. If the app is already open when a new message comes in, it can also show a phone notification at the top of the screen.
 
 ## Library
-The inbox list doesn't need anything new. It uses Firestore and Jetpack Compose, which we already have.
-For the phone notification, we would use NotificationCompat, which is Android's built-in tool for notifications. "Compat" means it works the same on old and new Android phones. We give it an icon, a title and the message text, and it shows the notification. This needs TA approval.
+For the inbox, we don't need any new library. When the draw finishes, it saves a won or lost message in Firestore for everyone on that lottery's waitlist, tagged with their ID (recipientId). The app reads that person's messages from Firestore and shows them as a list using Jetpack Compose, with the newest at the top. It's a list because someone might enter more than one lottery and get more than one message. We already use Firestore and Jetpack Compose in the project.
+The only new library is NotificationCompat, which is Android's built-in tool for showing a notification at the top of the phone. We give it an icon, a title and the message text, and it shows the notification. This needs TA approval.
 It needs two setup steps: a notification channel (a category like "Lottery results" that users can turn on or off), and asking the user for permission on Android 13 and newer.
 We are not using Firebase Cloud Messaging for now (see risks).
 
