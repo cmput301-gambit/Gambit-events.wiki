@@ -20,22 +20,6 @@ Owner: Avnil Sharma
 | Team members | [doc/team.txt](https://github.com/cmput301-gambit/Gambit-events/blob/main/doc/team.txt) & [README](https://github.com/cmput301-gambit/Gambit-events) |
 | Licence | [LICENSE](https://github.com/cmput301-gambit/Gambit-events/blob/main/LICENSE.md) (Apache 2.0) |
 
-## Automatic Lottery Draw Options
-WorkManager on device
-- Would be instantiated for each device
-- Primarily used when trying to delay a device specific function passed life.
-- Under certain conditions WorkManager will not run, meaning that lotteries could
-fail to update the entrants.
-
-Firebase
-- Would run a single time each day, independent of each user device.
-- Interacting with multiple datatypes can be difficult considering python and java don't like each other. May require certain datatypes to be converted (such as LocalDate into epochs)
-
-draw-on-next-open fallback:
-- Would draw the lotteries when the campsite owner opens their app next.
-- Would provide inconsistent times or missed lotteries depending on when/if the campsite owner opens their app.
-
-
 ## Issues
 
 - One issue per user story, titled with its story number from the project description, e.g. `US 01.02.01`.
