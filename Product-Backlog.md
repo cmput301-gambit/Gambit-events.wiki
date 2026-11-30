@@ -73,3 +73,24 @@ Owners: Karl Markowski, Yousif Al-Anbaki
 | 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | No |
 | 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | Medium | No |
 | 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | No |
+
+# Part 4 Additions #
+New stories introduced in the Part 4 specification.
+
+| US # | Story | Points | Risk | Halfway |
+|------|-------|--------|------|---------|
+| 01.08.02 | As an entrant, I want to add, update, or remove my profile image. | 2 | Low | No |
+| 01.13.02 | As an entrant, I want to post a review for a campsite. | 2 | Medium | No |
+| 01.14.01 | As an entrant, I want to message the campsite owner for a reservation that I have. | 3 | Medium | No |
+| 02.04.08 | As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. | 3 | High | No |
+| 03.09.01 | As an admin, I want to remove campsite ratings that violate app policy. | 2 | Low | No |
+| 03.10.01 | As an admin, I want to remove campsite reviews that violate app policy. | 2 | Low | No |
+
+# Status at Part 4 Checkpoint #
+All user stories are done and merged to `main` as of the Part 4 checkpoint (2026-11-30).
+
+| Area | Done |
+|---|---|
+| Entrant | 01.01.01–01.14.01 (all 30 stories) |
+| Owner | 02.01.01–02.12.01 (all 25 stories) |
+| Admin | 03.01.01–03.12.01 (all 12 stories) |
