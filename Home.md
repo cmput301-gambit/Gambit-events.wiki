@@ -20,6 +20,30 @@ Team Gambit
 | CRC Cards | 1 | Muhanad Sawalha | @Mooplex | All CRC cards written and checked for missing classes and matching collaborators |
 | Wiki Structure and Tool Use | 1 | Avnil Sharma | @setab-as | Wiki home page and navigation; README; .gitignore; checking every member has commits and assigned issues |
 
+## Part 4 Deliverables (Final Checkpoint)
+| # | Deliverable | Where | Owner(s) |
+|---|---|---|---|
+| 1 | TA feedback addressed | [Repository](https://github.com/cmput301-gambit/Gambit-events) | All |
+| 2 | Code base | [Repository](https://github.com/cmput301-gambit/Gambit-events) | All |
+| 3 | Code documentation | KDoc on every class in `app/src/main/java` | All |
+| 4 | Test cases | [Unit tests](https://github.com/cmput301-gambit/Gambit-events/tree/main/app/src/test/java/com/campsitereservationapp) | All |
+| 5 | Object-oriented design | [[UML Diagrams]], [[CRC Cards]] | Muhanad Sawalha, Noah Walters |
+| 6 | Product backlog | [[Product Backlog]], [Issues](https://github.com/cmput301-gambit/Gambit-events/issues) | Karl Markowski, Yousif Al-Anbaki |
+| 7 | UI mockups and storyboards | [[UI Mockups]], [[Storyboards]] | Noah Walters, Arien Alabar |
+| 8 | Sprint planning and reviews | [Sprints](https://docs.google.com/spreadsheets/d/18kuwMBEJf3PEDdaCp6hC1MKUZc6apJv8QZh8F6zi6es/edit?gid=549967066#gid=549967066) | All |
+| 9 | Demo | Live in lab | All |
+| 10 | Tool use | [[Tool Use]], [Project Board](https://github.com/orgs/cmput301-gambit/projects/3), [AI use statement](https://github.com/cmput301-gambit/Gambit-events#ai-use-statement) | Avnil Sharma |
+
+## Part 4 Team Roles
+| Role | Name | GitHub |
+|---|---|---|
+| Firestore & Models | Muhanad Sawalha | @Mooplex |
+| UI: Navigation & Design | Arien Alabar | @taetark |
+| UI: Entrant Screens | Noah Walters | @Du-ck-01 |
+| Feature: Campsites | Avnil Sharma | @setab-as |
+| Feature: Lotteries | Karl Markowski | @MayorHotdog |
+| Feature: Notifications & Booking | Yousif Al-Anbaki | @yousif0606 |
+
 ## Key Dates
 
 | Event | When | Status |
