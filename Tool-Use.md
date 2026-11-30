@@ -41,7 +41,7 @@ Owner: Avnil Sharma
 Excluded by `.gitignore`:
 
 - `build/`, `.gradle/`, `.idea/`, `local.properties`, `*.iml`
-- `google-services.json` and any API keys (Once Firebase is added in Part 3)
+- `google-services.json` and any API keys
 
 ## AI Tools
 
