@@ -172,4 +172,4 @@ ViewModel → XxxRepository → Repository<T> (shared rules) → DataSource
 
 ---
 
-*Architecture and design patterns planned and written out by Muhanad Sawalha. This section was written and compiled by Claude Opus 5.5 (Anthropic), via Claude, from Muhanad's design notes, the project's CLAUDE.md and the codebase, accessed Nov 30, 2026.*
+*Architecture and design patterns planned and written out by Muhanad Sawalha. This section was written and compiled by Claude Opus 5.5 (Anthropic), via Claude, from Muhanad's design notes, and diagrams, accessed Nov 30, 2026.*
