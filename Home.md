@@ -23,7 +23,7 @@ Team Gambit
 ## Part 4 Deliverables (Final Checkpoint)
 | # | Deliverable | Where | Owner(s) |
 |---|---|---|---|
-| 1 | TA feedback addressed | [Repository](https://github.com/cmput301-gambit/Gambit-events) | All |
+| 1 | TA feedback addressed | [UI fixes](https://docs.google.com/spreadsheets/d/18kuwMBEJf3PEDdaCp6hC1MKUZc6apJv8QZh8F6zi6es/edit?gid=912345678#gid=912345678) | All |
 | 2 | Code base | [Repository](https://github.com/cmput301-gambit/Gambit-events) | All |
 | 3 | Code documentation | KDoc on every class in `app/src/main/java` | All |
 | 4 | Test cases | [Unit tests](https://github.com/cmput301-gambit/Gambit-events/tree/main/app/src/test/java/com/campsitereservationapp) | All |
