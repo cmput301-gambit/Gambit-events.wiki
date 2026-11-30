@@ -1,6 +1,8 @@
 > [!TIP]
 > Click any diagram to open it full size in a new tab. They're vector (SVG), so zoom with **Ctrl + scroll** (or pinch) and the text stays sharp.
 
+*Diagrams by Noah Walters (made in draw.io).*
+
 ## Notification
 
 <a href="https://github.com/user-attachments/assets/3c648387-c4fc-443d-9bb5-dfecca3b7a17" target="_blank"><img width="402" alt="Notification UML diagram" src="https://github.com/user-attachments/assets/3c648387-c4fc-443d-9bb5-dfecca3b7a17" /></a>
