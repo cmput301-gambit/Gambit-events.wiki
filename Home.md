@@ -20,6 +20,16 @@ Team Gambit
 | CRC Cards | 1 | Muhanad Sawalha | @Mooplex | All CRC cards written and checked for missing classes and matching collaborators |
 | Wiki Structure and Tool Use | 1 | Avnil Sharma | @setab-as | Wiki home page and navigation; README; .gitignore; checking every member has commits and assigned issues |
 
+## Part 3 Team Roles
+| Role | Name | GitHub |
+|---|---|---|
+| Firestore & Models | Muhanad Sawalha | @Mooplex |
+| UI: Navigation & Design | Arien Alabar | @taetark |
+| UI: Entrant Screens | Noah Walters | @Du-ck-01 |
+| Feature: Campsites | Avnil Sharma | @setab-as |
+| Feature: Lotteries | Karl Markowski | @MayorHotdog |
+| Feature: Notifications & Booking | Yousif Al-Anbaki | @yousif0606 |
+
 ## Part 4 Deliverables (Final Checkpoint)
 | # | Deliverable | Where | Owner(s) |
 |---|---|---|---|
@@ -35,14 +45,14 @@ Team Gambit
 | 10 | Tool use | [[Tool Use]], [Project Board](https://github.com/orgs/cmput301-gambit/projects/3), [AI use statement](https://github.com/cmput301-gambit/Gambit-events#ai-use-statement) | Avnil Sharma |
 
 ## Part 4 Team Roles
-| Role | Name | GitHub |
-|---|---|---|
-| Firestore & Models | Muhanad Sawalha | @Mooplex |
-| UI: Navigation & Design | Arien Alabar | @taetark |
-| UI: Entrant Screens | Noah Walters | @Du-ck-01 |
-| Feature: Campsites | Avnil Sharma | @setab-as |
-| Feature: Lotteries | Karl Markowski | @MayorHotdog |
-| Feature: Notifications & Booking | Yousif Al-Anbaki | @yousif0606 |
+| Role | Name | GitHub | Part 4 work | Points |
+|---|---|---|---|---|
+| Admin, Data & Firestore | Muhanad Sawalha | @Mooplex | Firestore security rules; cascade deletes for profiles and owners (01.08.01, 03.02.01, 03.07.01); admin role composition (03.11.01); admin browse and remove for profiles, images, ratings and reviews (03.05.01, 03.06.01, 03.03.01, 03.09.01, 03.10.01); notification and message logs (03.08.01, 03.12.01) | 25 |
+| UI Design & Reservation Lists | Arien Alabar | @taetark | App-wide UI redesign (home page, search); entrant past reservations (01.06.02); owner active, past and cancelled reservation lists (02.07.01–02.07.03) | 8 |
+| Entrant Profile & Ratings | Noah Walters | @Du-ck-01 | Ratings (01.13.01); profile image (01.08.02); notification opt-out (01.10.01); policy and guidelines (01.11.01); reservation and cancellation CSV export (01.05.02, 01.07.02); sprint wiki pages and issue assignment | 12 |
+| Campsites, Reviews & Shared Lotteries | Avnil Sharma | @setab-as | Booked dates (02.06.01); owner rejects a reservation (02.08.01); rules confirmation (02.11.01); written reviews (01.13.02); co-owned lotteries (02.04.08); wiki and tool use | 14 |
+| Lotteries & QR Scanning | Karl Markowski | @MayorHotdog | QR spike; QR scanning (01.12.01); multi-campsite lotteries (02.04.02, 01.04.02); edit lottery listing (02.04.06); waitlist capacity (02.04.07) | 13 |
+| Notifications, Messaging & QR Codes | Yousif Al-Anbaki | @yousif0606 | QR code generation (02.02.01); owner notifies the waitlist (02.10.01); sent notifications list (02.10.02); owner ↔ entrant messaging (02.12.01, 01.14.01) | 14 |
 
 ## Key Dates
 
