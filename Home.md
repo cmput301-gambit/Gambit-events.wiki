@@ -40,7 +40,7 @@ Team Gambit
 | 5 | Object-oriented design | [[UML Diagrams]], [[CRC Cards]] | Muhanad Sawalha, Noah Walters |
 | 6 | Product backlog | [[Product Backlog]], [Issues](https://github.com/cmput301-gambit/Gambit-events/issues) | Karl Markowski, Yousif Al-Anbaki |
 | 7 | UI mockups and storyboards | [[UI Mockups]], [[Storyboards]] | Noah Walters, Arien Alabar |
-| 8 | Sprint planning and reviews | [[Sprint Planning and Reviews]] | All |
+| 8 | Sprint planning and reviews | [[Sprint Planning and Reviews]], [Planning spreadsheet](https://docs.google.com/spreadsheets/d/18kuwMBEJf3PEDdaCp6hC1MKUZc6apJv8QZh8F6zi6es/edit?gid=440044004#gid=440044004) | All |
 | 9 | Demo | Live in lab | All |
 | 10 | Tool use | [[Tool Use]], [Project Board](https://github.com/orgs/cmput301-gambit/projects/3), [AI use statement](https://github.com/cmput301-gambit/Gambit-events#ai-use-statement) | Avnil Sharma |
 

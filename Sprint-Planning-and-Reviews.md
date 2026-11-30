@@ -4,7 +4,7 @@ Owners: all team members.
 
 Each table is the plan made at the start of the sprint: what was planned, who did it, and the pull requests that did the work. **Finished in** is the sprint in which the work was merged, so a story that slipped shows the later sprint.
 
-Moved here from the team's planning spreadsheet on Nov 30, 2026, and checked against the GitHub issues and pull requests.
+Built from the team's [planning spreadsheet](https://docs.google.com/spreadsheets/d/18kuwMBEJf3PEDdaCp6hC1MKUZc6apJv8QZh8F6zi6es/edit?gid=440044004#gid=440044004) on Nov 30, 2026, and checked against the GitHub issues and pull requests. The spreadsheet has more detail: area, risk and status for every story, the team roles and workload, and the UI fixes list.
 
 | Sprint | Dates | Items planned | Points | Finished as planned | Finished early | Finished in a later sprint |
 |---|---|---|---|---|---|---|
