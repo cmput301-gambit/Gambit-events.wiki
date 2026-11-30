@@ -74,6 +74,16 @@ Owners: Karl Markowski, Yousif Al-Anbaki
 | 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | Medium | No |
 | 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | No |
 
+# Status at Halfway Checkpoint #
+State of `main` at the Part 3 Halfway deadline (2026-11-06 17:00, last merge PR #101).
+Of the 32 stories planned for halfway, 27 were done and 5 were partly done (model and repository only).
+
+| Area | Done | Partly done (model/repository only, no screen yet) |
+|---|---|---|
+| Entrant | 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, 01.03.01, 01.03.02, 01.04.01, 01.05.01, 01.06.01, 01.07.01, 01.07.03, 01.09.01 | 01.04.03 |
+| Owner | 02.01.01, 02.01.02, 02.01.03, 02.01.04, 02.03.01, 02.05.01, 02.09.01 | 02.04.01, 02.04.03, 02.04.04, 02.04.05 |
+| Admin | 03.01.01, 03.04.01 | — |
+
 # Part 4 Additions #
 New stories introduced in the Part 4 specification.
 
