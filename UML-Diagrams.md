@@ -83,7 +83,7 @@ classDiagram
 
     Repository <|-- CampsiteRepository
     Repository <|-- LotteryRepository
-    Repository o-- DataSource : 1
+    Repository o-- "1" DataSource
     DataSource <|.. FirestoreDataSource
     DataSource <|.. MockDataSource
     Repository ..> Identifiable : T must be
@@ -104,8 +104,8 @@ ViewModel → XxxRepository → Repository<T> (shared rules) → DataSource
 
 **Where it is in our code and diagrams:**
 
-- `Repository<T>` (`data/Repository.kt`, the **Repository (General)** diagram) is an abstract base class. It holds the rules every repository shares: `observeAll`, `observeWhere`, `getAll`, `get`, `newId`, `add`, `update`, `delete`, `seedIfEmpty`.
-- `add` refuses a blank or duplicate ID and `update` refuses an ID that doesn't exist. Both throw `IllegalArgumentException`. Because this lives in the base class, every repository gets the same checks for free.
+- `Repository<T>` (`data/Repository.kt`, the **Repository (General)** diagram) is an abstract base class. It holds the operations every repository shares: `observeAll`, `observeWhere`, `getAll`, `getWhere`, `get`, `newId`, `add`, `update`, `delete`, `seedIfEmpty`, plus a `modify` that only subclasses can call.
+- `add` refuses a blank or duplicate ID and `update` refuses an ID that doesn't exist. Both throw `IllegalArgumentException`. The blank-ID check lives in `Repository`, and both data sources run the duplicate and missing-ID checks the same way (Firestore inside a transaction), so every repository gets the same rules for free.
 - Each model has its own subclass that adds the questions only that model needs (the **Repository Overview** diagram):
   - `CampsiteRepository`: `getByOwner`, `observeByOwner`
   - `LotteryRepository`: `joinWaitingList`, `leaveWaitingList`, `drawDueLotteries`
@@ -156,7 +156,7 @@ ViewModel → XxxRepository → Repository<T> (shared rules) → DataSource
 - `User` has three optional role fields: `entrant: Entrant?`, `owner: CampsiteOwner?`, `admin: Admin?`. A role is "on" when its field isn't null (`isEntrant`, `isOwner`, `isAdmin`).
 - Each role class holds the `userId` it belongs to. There is no role enum.
 - The filled diamonds with `0..1` from `User` to `Entrant`, `CampsiteOwner` and `Admin` show this.
-- Helpers like `withOwnerRole()` / `withoutOwnerRole()` add or remove a role without touching the others.
+- `withOwnerRole()` / `withoutOwnerRole()` add or remove the owner role without touching the entrant or admin roles.
 - In Firestore the roles are saved as booleans `isEntrant` / `isOwner` / `isAdmin` and rebuilt into role objects when read.
 
 **Why we chose it over inheritance:**
