@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**Part 2**
+**Tabs**
 - [[Product Backlog]]
 - [[UI Mockups]]
 - [[Storyboards]]
