@@ -3,6 +3,8 @@
 
 *Diagrams by Noah Walters (made in draw.io).*
 
+Notes on design patterns can be found below the UML diagrams.
+
 ## Notification
 
 <a href="https://github.com/user-attachments/assets/3c648387-c4fc-443d-9bb5-dfecca3b7a17" target="_blank"><img width="402" alt="Notification UML diagram" src="https://github.com/user-attachments/assets/3c648387-c4fc-443d-9bb5-dfecca3b7a17" /></a>
